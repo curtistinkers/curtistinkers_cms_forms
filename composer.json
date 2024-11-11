@@ -1,0 +1,18 @@
+{
+    "name": "drupal/drupal_cms_forms",
+    "type": "drupal-recipe",
+    "description": "Provides a simple contact form, and tools for building more complex forms.",
+    "version": "dev-main",
+    "require": {
+        "drupal/drupal_cms_anti_spam": "*",
+        "drupal/core": ">=10.3",
+        "drupal/webform": "^6.3"
+    },
+    "extra": {
+        "patches": {
+            "drupal/webform": {
+                "#3486242: Webform's default editor violates config schema validation": "https://git.drupalcode.org/project/webform/-/merge_requests/542.diff"
+            }
+        }
+    }
+}
