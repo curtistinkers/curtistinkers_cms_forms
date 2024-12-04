@@ -1,7 +1,6 @@
 {
     "name": "drupal/drupal_cms_forms",
     "description": "Provides a simple contact form, and tools for building more complex forms.",
-    "version": "dev-main",
     "type": "drupal-recipe",
     "license": ["GPL-2.0-or-later"],
     "require": {
