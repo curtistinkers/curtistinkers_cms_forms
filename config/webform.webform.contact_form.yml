@@ -32,6 +32,8 @@ elements: |-
     '#type': textarea
     '#title': Message
     '#required': true
+  captcha:
+    '#type': captcha
 css: ''
 javascript: ''
 settings:
