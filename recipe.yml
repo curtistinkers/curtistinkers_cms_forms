@@ -1,6 +1,6 @@
 name: Forms
 type: Drupal CMS
-description: Provides a simple contact form, and tools for building more complex forms.
+description: Adds a simple contact form, and tools for building forms.
 recipes:
   - drupal_cms_anti_spam
 install:
