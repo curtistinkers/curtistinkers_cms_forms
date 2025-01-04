@@ -8,7 +8,6 @@ install:
   - editor
   - filter
   - menu_link_content
-  - shortcut
   - views
   - webform
   - webform_ui
@@ -16,8 +15,6 @@ config:
   # If Webform's config already exists, we don't really care what it looks like.
   strict: false
   import:
-    shortcut:
-      - shortcut.set.default
     system:
       - system.menu.main
     webform:
