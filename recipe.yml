@@ -3,6 +3,7 @@ type: Drupal CMS
 description: Adds a simple contact form, and tools for building forms.
 recipes:
   - drupal_cms_anti_spam
+  - drupal_cms_page
 install:
   - captcha
   - editor
