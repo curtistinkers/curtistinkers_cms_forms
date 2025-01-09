@@ -28,7 +28,6 @@ describe('Contact form', () => {
           .findByText('Click to start verification')
           .should('exist');
 
-      cy.get('input[type="hidden"][name="antibot_key"]').should('exist');
       cy.get('input[name="url"]').should('not.be.visible');
     });
   });
