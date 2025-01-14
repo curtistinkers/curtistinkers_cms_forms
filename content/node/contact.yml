@@ -61,16 +61,6 @@ default:
                 third_party_settings: {  }
             weight: 1
             additional: {  }
-          eab74fa2-cc48-4424-b6f0-43cf82401880:
-            uuid: eab74fa2-cc48-4424-b6f0-43cf82401880
-            region: content
-            configuration:
-              id: 'extra_field_block:node:page:links'
-              label_display: '0'
-              context_mapping:
-                entity: layout_builder.entity
-            weight: 2
-            additional: {  }
           eac039fb-8ad9-40a7-86cb-700e0bb303ae:
             uuid: eac039fb-8ad9-40a7-86cb-700e0bb303ae
             region: content
