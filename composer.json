@@ -8,5 +8,6 @@
         "drupal/drupal_cms_page": "1.x-dev",
         "drupal/core": ">=10.4",
         "drupal/webform": "^6.3-beta1"
-    }
+    },
+    "version": "1.x-dev"
 }
