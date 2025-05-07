@@ -6,7 +6,7 @@
     "require": {
         "drupal/drupal_cms_anti_spam": "^1",
         "drupal/drupal_cms_page": "^1",
-        "drupal/core": ">=10.4",
+        "drupal/core": "^10.4 || ^11",
         "drupal/webform": "^6.3-beta1"
     },
     "version": "1.x-dev"
