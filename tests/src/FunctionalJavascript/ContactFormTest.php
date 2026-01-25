@@ -9,9 +9,12 @@ use Drupal\FunctionalTests\Core\Recipe\RecipeTestTrait;
 use Drupal\webform\Entity\Webform;
 use PHPUnit\Framework\Attributes\Group;
 use PHPUnit\Framework\Attributes\IgnoreDeprecations;
+use PHPUnit\Framework\Attributes\RunTestsInSeparateProcesses;
 
 #[Group('drupal_cms_forms')]
+#[Group('drupal_cms')]
 #[IgnoreDeprecations]
+#[RunTestsInSeparateProcesses]
 final class ContactFormTest extends WebDriverTestBase {
 
   use RecipeTestTrait;
