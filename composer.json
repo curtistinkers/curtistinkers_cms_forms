@@ -1,6 +1,6 @@
 {
     "name": "curtistinkers/curtistinkers_cms_forms",
-    "description": "Adds a contact and newsletter signup form, and tools for building forms.",
+    "description": "Adds contact and newsletter signup forms, and tools for building forms.",
     "type": "drupal-recipe",
     "license": ["GPL-2.0-or-later"],
     "authors": [
@@ -14,8 +14,8 @@
         "drupal", "drupal-cms", "drupal-recipe", "curtistinkers-cms"
     ],
     "support": {
-        "source": "https://github.com/curtistinkers/curtistinkers_cms_blog",
-        "issues": "https://github.com/curtistinkers/curtistinkers_cms_blog/issues"
+        "source": "https://github.com/curtistinkers/curtistinkers_cms_forms",
+        "issues": "https://github.com/curtistinkers/curtistinkers_cms_forms/issues"
     },
     "repositories": {
         "drupal": {
