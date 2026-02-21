@@ -1,5 +1,5 @@
 name: Forms
-type: Drupal CMS
+type: Curtis Tinkers CMS
 description: Adds a simple contact form, and tools for building forms.
 recipes:
   - drupal_cms_anti_spam
