@@ -12,25 +12,61 @@ close: null
 uid: 1
 template: false
 archive: false
-id: contact_form
-title: Contact
-description: '<p>A basic site-wide contact form for your website. Submissions are stored as well as emailed to the site administrator.</p>'
-categories: {  }
+id: newsletter_sign_up
+title: 'Newsletter sign-up'
+description: '<p>A simple form on the front page for visitors to sign up for our newsletter.</p>'
+categories:
+  - Newsletter
 elements: |-
-  name:
-    '#type': textfield
-    '#title': Name
-    '#required': true
-  email:
-    '#type': email
-    '#title': Email
-    '#required': true
-  message:
-    '#type': textarea
-    '#title': Message
-    '#required': true
+  newsletter_sign_up_flexbox:
+    '#type': container
+    '#attributes':
+      class:
+        - flex
+        - w-full
+        - flex-col
+        - gap-6
+        - 'sm:flex-row'
+        - justify-center
+        - items-center
+    email:
+      '#type': email
+      '#title': Email
+      '#description': '<p>Enter your email address.</p>'
+      '#minlength': 5
+      '#maxlength': 255
+      '#placeholder': john.doe@example.com
+      '#required': true
+      '#required_error': 'You must enter an email address to sign up.'
+      '#label_attributes':
+        class:
+          - sr-only
+    actions:
+      '#type': webform_actions
+      '#title': 'Submit button(s)'
+      '#submit__label': 'Sign up'
+      '#submit__attributes':
+        class:
+          - font-medium
+          - rounded-xl
+          - px-6
+          - py-3
+          - text-lg
+          - bg-accent
+          - text-accent-foreground
   captcha:
     '#type': captcha
+    '#title_display': ''
+    '#description_display': ''
+    '#attributes':
+      class:
+        - flex
+        - w-full
+        - flex-col
+        - gap-6
+        - 'sm:flex-row'
+        - justify-center
+        - items-center
 css: ''
 javascript: ''
 settings:
@@ -39,16 +75,16 @@ settings:
   ajax_progress_type: ''
   ajax_effect: ''
   ajax_speed: null
-  page: true
+  page: false
   page_submit_path: ''
   page_confirm_path: ''
   page_theme_name: ''
-  form_title: both
-  form_submit_once: false
+  form_title: source_entity_webform
+  form_submit_once: true
   form_open_message: ''
   form_close_message: ''
   form_exception_message: ''
-  form_previous_submissions: false
+  form_previous_submissions: true
   form_confidential: false
   form_confidential_message: ''
   form_disable_remote_addr: false
@@ -57,7 +93,7 @@ settings:
   form_prepopulate_source_entity: false
   form_prepopulate_source_entity_required: false
   form_prepopulate_source_entity_type: ''
-  form_unsaved: false
+  form_unsaved: true
   form_disable_back: false
   form_submit_back: false
   form_disable_autocomplete: false
@@ -84,7 +120,7 @@ settings:
   submission_label: ''
   submission_exception_message: ''
   submission_locked_message: ''
-  submission_log: false
+  submission_log: true
   submission_excluded_elements: {  }
   submission_exclude_empty: false
   submission_exclude_empty_checkbox: false
@@ -101,7 +137,7 @@ settings:
   autofill: false
   autofill_message: ''
   autofill_excluded_elements: {  }
-  wizard_progress_bar: true
+  wizard_progress_bar: false
   wizard_progress_pages: false
   wizard_progress_percentage: false
   wizard_progress_link: false
@@ -136,17 +172,17 @@ settings:
   draft_loaded_message: ''
   draft_pending_single_message: ''
   draft_pending_multiple_message: ''
-  confirmation_type: inline
+  confirmation_type: modal
   confirmation_url: ''
-  confirmation_title: 'Thank you'
-  confirmation_message: '<h2>Thanks for contacting us!</h2><p>We have received your message and will get back to you soon.</p>'
+  confirmation_title: Congratulations!
+  confirmation_message: '<p>You are signed up for our newsletter. Check your inbox for a confirmation email.</p>'
   confirmation_attributes: {  }
-  confirmation_back: false
+  confirmation_back: true
   confirmation_back_label: ''
   confirmation_back_attributes: {  }
   confirmation_exclude_query: false
   confirmation_exclude_token: false
-  confirmation_update: false
+  confirmation_update: true
   limit_total: null
   limit_total_interval: null
   limit_total_message: ''
@@ -215,43 +251,5 @@ access:
     roles: {  }
     users: {  }
     permissions: {  }
-handlers:
-  email:
-    id: email
-    handler_id: email
-    label: Email
-    notes: ''
-    status: true
-    conditions: {  }
-    weight: 0
-    settings:
-      states:
-        - completed
-      to_mail: _default
-      to_options: {  }
-      bcc_mail: ''
-      bcc_options: {  }
-      cc_mail: ''
-      cc_options: {  }
-      from_mail: _default
-      from_options: {  }
-      from_name: _default
-      reply_to: ''
-      return_path: ''
-      sender_mail: ''
-      sender_name: ''
-      subject: _default
-      body: _default
-      excluded_elements: {  }
-      ignore_access: false
-      exclude_empty: true
-      exclude_empty_checkbox: false
-      exclude_attachments: false
-      html: true
-      attachments: false
-      twig: false
-      theme_name: ''
-      langcode: ''
-      parameters: {  }
-      debug: false
+handlers: {  }
 variants: {  }
